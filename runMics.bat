@@ -1,0 +1,1 @@
+python mics.py > mics.txt
